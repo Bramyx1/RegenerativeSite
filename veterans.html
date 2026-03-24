@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veterans | The Regenerative Center</title>
+    <meta name="description" content="Veterans Affairs Community Care Network information, referral steps, common conditions treated, and veteran-specific care at The Regenerative Center." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site-config.js"></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="The Regenerative Center home">
+        <span class="brand-symbol">R</span>
+        <span class="brand-text"><strong>The Regenerative Center</strong><span>Paducah, Kentucky</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="veterans.html">Veterans</a>
+        <a href="testimonials.html">Stories</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-pill nav-pill-light" href="contact.html" data-action="schedule">Schedule Appointment</a>
+        <a class="nav-pill" href="contact.html" data-action="payment">Pay Online</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Veterans Affairs Community Care Network partner</p>
+        <h1>Healthcare for veterans with non-surgical, non-opioid treatment options.</h1>
+        <p class="hero-text">The Regenerative Center works with the Veterans Affairs Community Care Network to provide pain management, physical therapy, and chiropractic care tailored to veterans.</p>
+      </section>
+      <section class="section content-grid reveal">
+        <article class="prose-card">
+          <p class="card-kicker">Program care overview</p>
+          <h2>Care built around function, not dependency.</h2>
+          <p>Veterans often deal with chronic pain linked to service-related injuries. The clinic focuses on non-surgical, non-opioid pain relief, personalized rehabilitation, and chiropractic care to restore mobility and improve day-to-day life.</p>
+          <ul class="card-list">
+            <li>Pain management without opioids</li>
+            <li>Rehabilitative physical therapy</li>
+            <li>Comprehensive chiropractic care</li>
+          </ul>
+        </article>
+        <article class="prose-card">
+          <p class="card-kicker">Common conditions treated</p>
+          <h2>Condition categories covered by the veterans page.</h2>
+          <ul class="card-list">
+            <li>Face and head: migraine headaches, trigeminal neuralgia, TMJ, cervicalgia</li>
+            <li>Upper extremity: carpal tunnel, cubital tunnel, epicondylitis, tendon injury</li>
+            <li>Back and neck: sciatica, stenosis, disc disorders, DDD, TOS, spondylosis</li>
+            <li>Shoulder: rotator cuff injury, frozen shoulder, bursitis, labral tear, impingement</li>
+            <li>Knee: osteoarthritis, ACL and MCL tear, meniscus tear, sprains, strains</li>
+            <li>Hip: osteoarthritis, ligament laxity, labral tear, bursitis</li>
+            <li>Leg and foot: plantar fasciitis, neuropathy, Achilles injury, ankle sprains</li>
+          </ul>
+        </article>
+        <article class="prose-card">
+          <p class="card-kicker">Referral steps</p>
+          <h2>How to request The Regenerative Center through VA Community Care.</h2>
+          <ol class="number-list">
+            <li>Contact your VA primary care provider by phone or through `myhealth.va.gov`.</li>
+            <li>Request Advancing Medical Solutions with NPI `1699454249` for pain management, chiropractic care, or physical therapy based on medical necessity.</li>
+            <li>Follow up with your VA primary care provider and stay in touch with The Regenerative Center’s patient care coordinator.</li>
+          </ol>
+        </article>
+        <article class="prose-card">
+          <p class="card-kicker">FAQ</p>
+          <h2>What veterans ask most often.</h2>
+          <p>Eligibility depends on VA approval and each veteran’s situation. The clinic communicates with the VA for coordinated care and can help guide patients through the process of getting started.</p>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div><strong>The Regenerative Center</strong><p>Regenerative medicine and non-surgical care in Paducah, Kentucky.</p></div>
+        <div><a href="services.html">Services</a><a href="providers.html">Providers</a><a href="veterans.html">Veterans</a></div>
+        <div><a href="testimonials.html">Patient Stories</a><a href="blog.html">Blog</a><a href="legal.html">Terms, Privacy, Disclaimer</a></div>
+        <div><a href="contact.html">Contact</a><a href="tel:2705545114">(270) 554-5114</a><a href="mailto:contactus@regencenterexperts.com">contactus@regencenterexperts.com</a></div>
+      </div>
+    </footer>
+    <div class="integration-modal" id="integration-modal" aria-hidden="true">
+      <div class="integration-backdrop" data-close-modal></div>
+      <div class="integration-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close">Close</button>
+        <p class="eyebrow" id="modal-eyebrow">Patient access</p>
+        <h2 id="modal-title">Complete your next step</h2>
+        <p class="modal-copy" id="modal-copy">This panel can launch a hosted booking or payment flow.</p>
+        <div class="modal-embed" id="modal-embed"></div>
+        <div class="modal-actions">
+          <a class="button button-primary" id="modal-primary-action" href="#" target="_blank" rel="noreferrer">Continue</a>
+          <button class="button button-secondary" type="button" data-close-modal>Return to site</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

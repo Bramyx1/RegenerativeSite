@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Stories | The Regenerative Center</title>
+    <meta name="description" content="Read patient testimonials and story summaries from The Regenerative Center." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site-config.js"></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="The Regenerative Center home">
+        <span class="brand-symbol">R</span>
+        <span class="brand-text"><strong>The Regenerative Center</strong><span>Paducah, Kentucky</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="veterans.html">Veterans</a>
+        <a href="testimonials.html">Stories</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-pill nav-pill-light" href="contact.html" data-action="schedule">Schedule Appointment</a>
+        <a class="nav-pill" href="contact.html" data-action="payment">Pay Online</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Patient stories</p>
+        <h1>What patients say after treatment starts working.</h1>
+        <p class="hero-text">Read patient feedback about pain relief, recovery, better movement, and the experience of being cared for by the team.</p>
+      </section>
+      <section class="section testimonial-list reveal">
+        <article class="testimonial-card">
+          <h3>“They gave me hope.”</h3>
+          <p>“They made me feel like family and they wanted to see me improve and feel better. They gave me hope.”</p>
+          <span>Tami</span>
+        </article>
+        <article class="testimonial-card">
+          <h3>“I've got my energy back and I feel great.”</h3>
+          <p>“I've got my energy back and I'm excited about doing things again. Finding out exactly what hormone and vitamin deficiencies I had allowed my providers to determine what changes were right for me. I've lost 15 pounds and feel great!”</p>
+          <span>David K.</span>
+        </article>
+        <article class="testimonial-card">
+          <h3>“Better than surgery anytime.”</h3>
+          <p>“Professional and friendly, overall great experience and better than surgery anytime!”</p>
+          <span>Richard</span>
+        </article>
+        <article class="testimonial-card">
+          <h3>“No more pain.”</h3>
+          <p>“Thank you all for caring and helping me get rid of my pain!”</p>
+          <span>Brandon D.</span>
+        </article>
+        <article class="testimonial-card">
+          <h3>“They gave me my quality of life back.”</h3>
+          <p>Across reviews, patients repeatedly mention hope, restored activity, less pain, and support from the full team.</p>
+          <span>Theme across PRP, stem cell, therapy, and decompression reviews</span>
+        </article>
+        <article class="testimonial-card">
+          <h3>Results vary by patient.</h3>
+          <p>The site’s legal disclaimer is important: testimonials reflect real patient experiences, but individual results are not guaranteed and may not be representative of every patient.</p>
+          <span>Legal disclaimer summary</span>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div><strong>The Regenerative Center</strong><p>Regenerative medicine and non-surgical care in Paducah, Kentucky.</p></div>
+        <div><a href="services.html">Services</a><a href="providers.html">Providers</a><a href="veterans.html">Veterans</a></div>
+        <div><a href="testimonials.html">Patient Stories</a><a href="blog.html">Blog</a><a href="legal.html">Terms, Privacy, Disclaimer</a></div>
+        <div><a href="contact.html">Contact</a><a href="tel:2705545114">(270) 554-5114</a><a href="mailto:contactus@regencenterexperts.com">contactus@regencenterexperts.com</a></div>
+      </div>
+    </footer>
+    <div class="integration-modal" id="integration-modal" aria-hidden="true">
+      <div class="integration-backdrop" data-close-modal></div>
+      <div class="integration-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close">Close</button>
+        <p class="eyebrow" id="modal-eyebrow">Patient access</p>
+        <h2 id="modal-title">Complete your next step</h2>
+        <p class="modal-copy" id="modal-copy">This panel can launch a hosted booking or payment flow.</p>
+        <div class="modal-embed" id="modal-embed"></div>
+        <div class="modal-actions">
+          <a class="button button-primary" id="modal-primary-action" href="#" target="_blank" rel="noreferrer">Continue</a>
+          <button class="button button-secondary" type="button" data-close-modal>Return to site</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

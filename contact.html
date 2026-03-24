@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | The Regenerative Center</title>
+    <meta name="description" content="Contact The Regenerative Center in Paducah, Kentucky to request an appointment, schedule a complimentary case review, or ask a billing question." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site-config.js"></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="The Regenerative Center home">
+        <span class="brand-symbol">R</span>
+        <span class="brand-text"><strong>The Regenerative Center</strong><span>Paducah, Kentucky</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="veterans.html">Veterans</a>
+        <a href="testimonials.html">Stories</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-pill nav-pill-light" href="contact.html" data-action="schedule">Schedule Appointment</a>
+        <a class="nav-pill" href="contact.html" data-action="payment">Pay Online</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Contact</p>
+        <h1>Request an appointment, a complimentary case review, or billing help.</h1>
+        <p class="hero-text">Conveniently located in Paducah, Kentucky. Patients also travel from across the United States and abroad for innovative non-surgical treatment.</p>
+      </section>
+      <section class="section contact reveal">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="eyebrow">Direct contact</p>
+            <h2>Talk to the clinic directly.</h2>
+            <p>Our patient care coordinator can help confirm appointment times, answer questions, and guide next steps.</p>
+            <div class="contact-direct">
+              <a href="tel:2705545114">(270) 554-5114</a>
+              <a href="mailto:contactus@regencenterexperts.com">contactus@regencenterexperts.com</a>
+              <p>2725 James Sanders Blvd. Paducah, KY 42001</p>
+              <p>Monday to Thursday: 8am to 6pm</p>
+              <p>Friday: 8am to 12pm</p>
+              <p>We accept most major insurances.</p>
+              <div class="direct-actions">
+                <a class="button button-primary" href="contact.html" data-action="schedule">Schedule appointment</a>
+                <a class="button button-secondary" href="contact.html" data-action="payment">Pay online</a>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" data-form="lead">
+            <label>Full name<input type="text" name="name" placeholder="Jordan Taylor" /></label>
+            <label>Email<input type="email" name="email" placeholder="jordan@example.com" /></label>
+            <label>Phone<input type="tel" name="phone" placeholder="(270) 555-1234" /></label>
+            <label>
+              Preferred next step
+              <select name="intent">
+                <option>Schedule an appointment</option>
+                <option>Schedule a complimentary case review</option>
+                <option>Ask a billing question</option>
+                <option>Make an online payment</option>
+              </select>
+            </label>
+            <label>
+              Which condition would you like evaluated?
+              <select name="condition">
+                <option>Back pain</option>
+                <option>Knee pain</option>
+                <option>Other orthopedic pain</option>
+                <option>Weight loss</option>
+                <option>Hormone imbalance</option>
+                <option>Sexual health</option>
+                <option>Neurological condition</option>
+                <option>Lung condition</option>
+                <option>Autoimmune condition</option>
+                <option>Sports injury</option>
+                <option>Hair restoration</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="4" placeholder="Tell us about your symptoms, goals, or question."></textarea></label>
+            <button class="button button-primary" type="submit">Send request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div><strong>The Regenerative Center</strong><p>Regenerative medicine and non-surgical care in Paducah, Kentucky.</p></div>
+        <div><a href="services.html">Services</a><a href="providers.html">Providers</a><a href="veterans.html">Veterans</a></div>
+        <div><a href="testimonials.html">Patient Stories</a><a href="blog.html">Blog</a><a href="legal.html">Terms, Privacy, Disclaimer</a></div>
+        <div><a href="contact.html">Contact</a><a href="tel:2705545114">(270) 554-5114</a><a href="mailto:contactus@regencenterexperts.com">contactus@regencenterexperts.com</a></div>
+      </div>
+    </footer>
+    <div class="integration-modal" id="integration-modal" aria-hidden="true">
+      <div class="integration-backdrop" data-close-modal></div>
+      <div class="integration-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close">Close</button>
+        <p class="eyebrow" id="modal-eyebrow">Patient access</p>
+        <h2 id="modal-title">Complete your next step</h2>
+        <p class="modal-copy" id="modal-copy">This panel can launch a hosted booking or payment flow.</p>
+        <div class="modal-embed" id="modal-embed"></div>
+        <div class="modal-actions">
+          <a class="button button-primary" id="modal-primary-action" href="#" target="_blank" rel="noreferrer">Continue</a>
+          <button class="button button-secondary" type="button" data-close-modal>Return to site</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
